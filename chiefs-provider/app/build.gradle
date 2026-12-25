@@ -1,0 +1,42 @@
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "com.allenhart.chiefsdata"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.allenhart.chiefsdata"
+        minSdk = 30
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0.0"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file("../../keys/allenhart-watchface.jks")
+            storePassword "allenhart2026"
+            keyAlias "allenhart"
+            keyPassword "allenhart2026"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "androidx.wear.watchface:watchface-complications-data-source:1.2.1"
+    implementation "androidx.annotation:annotation:1.8.2"
+}

@@ -1,0 +1,15 @@
+﻿build/
+dist/
+keys/
+*.jks
+*.keystore
+*.apk
+*.aab
+chiefs-provider/.gradle/
+chiefs-provider/app/build/
+chiefs-provider/local.properties
+chiefs-worker/.wrangler/
+chiefs-worker/node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

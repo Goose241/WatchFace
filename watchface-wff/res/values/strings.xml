@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">Climber Midnight Neon</string>
+    <string name="theme_mode_label">Color Theme</string>
+    <string name="theme_midnight_label">Midnight Neon</string>
+    <string name="theme_cyan_label">Cyan Focus</string>
+    <string name="theme_spectrum_label">Neon Spectrum</string>
+    <string name="theme_chiefs_label">Chiefs Mode</string>
+    <string name="auto_chiefs_label">Auto Chiefs on Game Days</string>
+    <string name="digital_size_label">Digital Clock Size</string>
+    <string name="digi_40_label">40 px</string>
+    <string name="digi_44_label">44 px</string>
+    <string name="digi_47_label">47 px</string>
+    <string name="digi_50_label">50 px</string>
+    <string name="digi_52_label">52 px</string>
+    <string name="numeral_size_label">Dial Numbers Size</string>
+    <string name="num_37_label">37 px</string>
+    <string name="num_42_label">42 px</string>
+    <string name="num_45_label">45 px</string>
+    <string name="num_48_label">48 px</string>
+    <string name="num_51_label">51 px</string>
+    <string name="steps_slot_label">Bottom Complication (Steps)</string>
+</resources>
